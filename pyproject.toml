@@ -7,5 +7,7 @@ requires-python = ">=3.13"
 dependencies = [
     "fastapi>=0.116.1",
     "fastmcp>=2.10.6",
+    "mcpauth>=0.1.1",
+    "starlette>=0.47.2",
     "uvicorn[standard]>=0.35.0",
 ]
